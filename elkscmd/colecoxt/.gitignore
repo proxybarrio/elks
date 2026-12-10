@@ -1,0 +1,10 @@
+/colecoxt
+*.BIN
+*.o
+*.s
+*.elf
+*.lst
+video/vtables.a88
+video/vall.a88
+runs/
+!prebuilt/*.BIN
